@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:58:57.717Z",
+  "generated_at": "2026-12-31T11:09:24.160Z",
   "items": {
     "problem:121": {
       "kind": "problem",
@@ -1216,6 +1216,19 @@
       "path": "math/0132-adam-bias-correction",
       "first_solved_at": "2026-12-31T10:58:56.439Z",
       "last_pushed_at": "2026-12-31T10:58:56.439Z"
+    },
+    "problem:1236": {
+      "kind": "problem",
+      "id": "1236",
+      "title": "One Adam Update Step",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1236",
+      "path": "problems/1236-one-adam-update-step",
+      "first_solved_at": "2026-12-31T11:09:23.048Z",
+      "last_pushed_at": "2026-12-31T11:09:23.048Z",
+      "language": "python",
+      "lines": 31
     }
   }
 }
