@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:17:06.013Z",
+  "generated_at": "2026-12-31T16:23:10.696Z",
   "items": {
     "problem:121": {
       "kind": "problem",
@@ -1291,9 +1291,9 @@
       "url": "https://www.deep-ml.com/problems/1342",
       "path": "problems/1342-trade-compute-for-memory-with-gradient-checkpointing",
       "first_solved_at": "2026-12-31T16:17:04.717Z",
-      "last_pushed_at": "2026-12-31T16:17:04.717Z",
+      "last_pushed_at": "2026-12-31T16:23:09.427Z",
       "language": "python",
-      "lines": 16
+      "lines": 22
     }
   }
 }
